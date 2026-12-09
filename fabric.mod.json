@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hero_client",
+  "version": "${version}",
+  "name": "HERO CLIENT",
+  "description": "A purple and cyan utility client with server shortcuts, IP HUD and a custom pay screen.",
+  "authors": ["HERO"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.hero.client.HeroClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
